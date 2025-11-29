@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+bot.env
+
+# Temporary files
+temp/
+*.csv
+*.xlsx
+*.xls
+
+# PyCharm
+.idea/
+__pycache__/
+*.pyc
