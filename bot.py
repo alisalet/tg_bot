@@ -604,7 +604,7 @@ ML анализ - анализ машинного обучения
             await self.cleanup_old_files(user_id)
 
             await update.message.reply_text(
-                f'Файл "{document.file_name}" успешно загружен!**\n\n'
+                f'Файл "{document.file_name}" успешно загружен!\n\n'
                 f'Формат: {file_extension.upper()}\n'
                 f'Размер данных: {df.shape[0]} строк, {df.shape[1]} колонок\n'
                 f'Выберите команду для анализа:',
